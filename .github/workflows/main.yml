@@ -1,0 +1,14 @@
+name: First Action Experiment
+
+on:
+  push:
+    branches:
+      - main
+      - experiment-2
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name:  Say hello
+        run:  echo "GitHub Actionsis running"  
